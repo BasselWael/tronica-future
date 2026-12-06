@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tronica-future.maplebun12.chatgpt.site/sitemap.xml
